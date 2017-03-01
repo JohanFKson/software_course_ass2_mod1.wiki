@@ -1,0 +1,1 @@
+I think the second iteration went fairly well. The largest problem for me was that I have not coded in Java for a few years which made even such a simple program take longer than it should have.  I would like to improve my method for resolving merge conflicts which was the hardest part of iteration 2.
