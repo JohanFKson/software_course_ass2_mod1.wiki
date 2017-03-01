@@ -1,1 +1,1 @@
-These are reflections on iteration 1.
+I had no previous experience of version control systems. Most of the tasks were fairly easy in the first iteration. The hardest part in this iteration was to implement the Ant build script. At the same time it surprised me that once you got a build script going how easy it was to actually write tests and execute them.
